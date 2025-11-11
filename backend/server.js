@@ -8,7 +8,7 @@ const app = express();
 const PORT = process.env.PORT || 5000;
 
 // **ADMIN PASSWORD CONSTANT**
-const ADMIN_PASSWORD = "xlxu erob upbn gcti";
+const ADMIN_PASSWORD = "pwrx kydd eajk hrtm";
 const path = require('path');
 
 // **Environment variable validation**
