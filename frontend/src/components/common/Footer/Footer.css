@@ -1,11 +1,12 @@
 .footer {
-  background: #333;
-  color: white;
+  background: var(--color-footer-bg);
+  color: var(--color-text);
   margin-top: auto;
+  border-top: 1px solid var(--color-border);
 }
 
 .footer-container {
-  max-width: 1200px;
+  max-width: var(--container-max);
   margin: 0 auto;
   padding: 0 20px;
 }
@@ -18,13 +19,13 @@
 }
 
 .footer-section h3 {
-  color: #007bff;
+  color: var(--color-accent);
   margin-bottom: 15px;
 }
 
 .footer-section h4 {
   margin-bottom: 15px;
-  color: #ccc;
+  color: var(--color-text-muted);
 }
 
 .footer-section ul {
@@ -38,20 +39,20 @@
 }
 
 .footer-section a {
-  color: #ccc;
+  color: var(--color-text-muted);
   text-decoration: none;
   transition: color 0.3s ease;
 }
 
 .footer-section a:hover {
-  color: #007bff;
+  color: var(--color-accent);
 }
 
 .footer-bottom {
-  border-top: 1px solid #444;
+  border-top: 1px solid var(--color-border);
   padding: 20px 0;
   text-align: center;
-  color: #999;
+  color: var(--color-text-muted);
   font-size: 14px;
 }
 

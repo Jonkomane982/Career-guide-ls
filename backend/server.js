@@ -9,6 +9,7 @@ const PORT = process.env.PORT || 5000;
 
 // **ADMIN PASSWORD CONSTANT**
 const ADMIN_PASSWORD = "xlxu erob upbn gcti";
+const path = require('path');
 
 // **Environment variable validation**
 const requiredEnvVars = [
@@ -59,6 +60,9 @@ app.use(cors({
 // Middleware
 app.use(express.json({ limit: '10mb' }));
 app.use(express.urlencoded({ extended: true }));
+
+// Serve uploaded files (transcripts) statically
+app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 
 // Manual CORS headers as additional protection
 app.use((req, res, next) => {
