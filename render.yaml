@@ -1,0 +1,22 @@
+services:
+  - type: web
+    name: career-guide-ls
+    env: node
+    plan: free
+    buildCommand: cd backend && npm install
+    startCommand: cd backend && npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000
+      - key: EMAIL_SERVICE
+        value: gmail
+      - key: EMAIL_USER
+        value: jonkomanelesoetsa@gmail.com
+      - key: EMAIL_PASS
+        value: cwyu fwcg cwws qjrt
+      - key: CLIENT_URL
+        value: http://localhost:5173
+      - key: JWT_SECRET
+        generateValue: true
